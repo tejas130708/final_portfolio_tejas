@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+    <title>Contact | Tejas Eadubilli</title>
+</head>
+
+<body>
+    <header>
+        <div class="wrap bar">
+            <a class="brand" href="index.html">Tejas Eadubilli</a>
+            <nav aria-label="Main">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="projects.html">Projects</a>
+                    <a href="contact.html" aria-current="page">Contact</a>
+            </nav>
+        </div>
+    </header>
+    <main class="wrap">
+        <section class="intro">
+            <p class="eyebrow">Let's connect</p>
+            <h1>Contact me</h1>
+            <p>Thanks for visiting my portfolio! If you'd like to share feedback, discuss technology, or connect about a project, feel free to reach out.</p>
+        </section>
+
+        <div class="contact-grid">
+            <section class="card contact-card">
+                <h2>Get in touch</h2>
+                <p><strong>Email:</strong> <a href="mailto:tejas.eadubilli@thesiu.in">tejas.eadubilli@thesiu.in</a></p>
+                <p><strong>Location:</strong> Visakhapatnam, Andhra Pradesh, India</p>
+            </section>
+
+            <section class="card contact-card">
+                <h2>Find me online</h2>
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/tejas-eadubilli-1b0b4b1b6/" target="_blank" rel="noopener">linkedin.com/in/tejas-eadubilli</a></p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/tejaseadubilli" target="_blank" rel="noopener">github.com/tejaseadubilli</a></p>
+            </section>
+
+            <section class="card contact-card full">
+                <h2>Send a message</h2>
+                <form id="contact-form">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <div class="actions">
+                        <button type="submit">Send message</button>
+                        <button type="reset">Clear form</button>
+                    </div>
+                    <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </div>
+    </main>
+    <footer id="footer">
+        <p>&copy; 2026 Tejas Eadubilli. All rights reserved.</p>
+    </footer>
+    <script>
+        // Demo behaviour: there is no backend yet, so confirm on the page instead of reloading.
+        const form = document.getElementById("contact-form");
+        const status = document.getElementById("form-status");
+
+        form.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const name = form.elements["name"].value.trim();
+            status.textContent = `Thanks, ${name}! Your message is ready to send once the form is connected to a backend.`;
+            form.reset();
+        });
+
+        form.addEventListener("reset", () => { status.textContent = ""; });
+    </script>
+</body>
+
+</html>
