@@ -349,7 +349,6 @@ textarea { resize: vertical; }
     font-weight: 600;
     min-height: 1.5em;
 }
-
 /* ---------- Footer ---------- */
 #footer {
     border-top: 1px solid var(--line);
